@@ -1,9 +1,8 @@
-## Installation
+Installation
+-----------------
+#### As a Meteor package:
 
-As a Meteor package:
-
-`meteor add superstringsoft:observatory`
-
+	meteor add superstringsoft:observatory
 Usage
 ---------
 
