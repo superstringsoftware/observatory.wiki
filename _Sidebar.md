@@ -1,5 +1,6 @@
 Documentation
-* 
+* Installation
 
 Guides
-* First Step
+* [First step](https://github.com/superstringsoftware/observatory/wiki/First-Start)
+
