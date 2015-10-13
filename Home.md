@@ -1,4 +1,4 @@
-#Welcome to Observatory Documentation!
+## Welcome to Observatory Documentation!
 
 Use the search box above, or the navigation tree on your right to find your way around.
 
