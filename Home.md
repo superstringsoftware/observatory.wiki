@@ -2,11 +2,11 @@
 
 Use the search box above, or the navigation tree on your right to find your way around.
 
-#What is it?
+###What is it?
 
 This is Observatory v0.4.8 - package that provides powerful, efficient and pretty logging, monitoring and application management for Meteor framework application development and deployment. See it in action and read full usage docs!
 
-#What does it do?
+###What does it do?
 
 * Easy logging with different log levels with corresponding methods for message output, optional logging to console, pretty output of both Client and Server logs right in the browser, logging of the currently logged-in user for additional control.
 
