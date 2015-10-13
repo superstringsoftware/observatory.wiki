@@ -22,6 +22,8 @@ Usage
 ## Success result
 ![](https://www.evernote.com/shard/s37/sh/38422604-e8c5-4750-816b-c913235b2c91/581ea967617239bef15cda0859e59a23/res/bb7848c1-2b8e-4d6c-a70a-cec71774791c/skitch.png?resizeSmall&width=832)
 
+###### Legend
+ 
 Icon | Description 
 ------------ | -------------
 ![](https://www.evernote.com/shard/s37/sh/e673575b-a517-4124-9dc0-a1cbecc5d98d/82fcb310b675f2c2/res/4b1999ae-8105-4b94-8abe-ce983a4f7f5b/skitch.png?resizeSmall&width=832)| Your application has Observatory package
