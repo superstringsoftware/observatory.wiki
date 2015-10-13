@@ -1,17 +1,16 @@
 Installation
 -----------------
-#### As a Meteor package:
-
-	meteor add superstringsoft:observatory
-Usage
----------
-
-	tb = Observatory.getToolbox()
-	tb.warn("This is a warning message")
+Install Observatory in your meteor app and deploy it to the server:
+```
+meteor add superstringsoft:observatory
+meteor deploy <your-app-url>
+```
 
 ## Sign in
 
 ![](https://www.evernote.com/shard/s37/sh/0ec62917-57df-460e-80b0-27bb99e34d98/4f37268b760378c4049e78e196b01dc0/res/845caff0-cb64-425e-889a-eac093a58a5b/skitch.png?resizeSmall&width=832)
+
+Then sign in to your Observatory account and add <your-app-url> as a new server. Setup wizard will guide you through necessary steps. You can also use Observatory with applications running on localhost, which is extremely useful during development. Just add http://localhost:[port] as a separate app.
 
 ## Add Application
 ![](https://www.evernote.com/shard/s37/sh/7e78d6f8-c073-4539-a091-219793a02e49/71258ab9e63efd82ad1f6c6e9700903d/res/c652eb86-3e47-4b49-a9b5-fd95a2fb27fe/skitch.png?resizeSmall&width=832)
