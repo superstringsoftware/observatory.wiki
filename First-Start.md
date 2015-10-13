@@ -1,5 +1,5 @@
-Installation
------------------
+### Installation
+
 Install Observatory in your meteor app and deploy it to the server:
 ```
 meteor add superstringsoft:observatory
