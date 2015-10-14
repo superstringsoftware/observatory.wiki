@@ -4,7 +4,7 @@ Use the search box above, or the navigation tree on your right to find your way 
 
 ###What is it?
 
-This is Observatory v0.4.8 - package that provides powerful, efficient and pretty logging, monitoring and application management for Meteor framework application development and deployment. See it in action and read full usage docs!
+This is Observatory v0.4.8 - package that provides powerful, efficient and pretty logging, monitoring and application management for [Meteor framework](https://www.meteor.com/) application development and deployment.
 
 ###What does it do?
 
