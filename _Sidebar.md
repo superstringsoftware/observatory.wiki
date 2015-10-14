@@ -6,5 +6,5 @@
 * Settings
 
 ### Frameworks
-* Galileo
+* [Galileo](https://github.com/superstringsoftware/observatory/wiki/Galileo)
 
