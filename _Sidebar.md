@@ -5,3 +5,6 @@
 * [Monitoring](https://github.com/superstringsoftware/observatory/wiki/Monitoring)
 * Settings
 
+### Frameworks
+* Galileo
+
