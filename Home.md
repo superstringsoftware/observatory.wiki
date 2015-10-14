@@ -1,6 +1,6 @@
-## Welcome to Observatory Documentation!
+### Index in the sidebar →
 
-Use the search box above, or the navigation tree on your right to find your way around.
+For a list of useful articles, see the Wiki sidebar. You can also browse all of the pages, but many of them are outdated or very specific; unfortunately on GitHub it's not possible to gracefully rename or deprecate pages so there is no way to organize that list.
 
 ###What is it?
 
